@@ -11,13 +11,16 @@ public class ValueChecker {
 		System.out.println("Enter a number:");
 		int num = in.nextInt();
 		
-		if (num == 7) {
-			System.out.println("That's lucky!");
-		} else if (num == 13) {
-			System.out.println("That's unlucky!");
-		} else {
-			System.out.println("That number is neither lucky nor unlucky!");
-		}
+		do {
+			if (num == 7) {
+				System.out.println("That's lucky!");
+			} else if (num == 13) {
+				System.out.println("That's unlucky!");
+			} else {
+				System.out.println("That number is neither lucky nor unlucky!");
+			}
+			num = in.nextInt();
+		} while(num != 0);
 		in.close();
 	}
 
